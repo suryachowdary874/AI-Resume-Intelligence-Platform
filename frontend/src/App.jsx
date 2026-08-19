@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_BASE_URL = "https://your-render-service.onrender.com";
+const API_BASE_URL = "https://ai-resume-intelligence-platform-sbkv.onrender.com";
 
 function navigate(path) {
   window.history.pushState({}, "", path);
