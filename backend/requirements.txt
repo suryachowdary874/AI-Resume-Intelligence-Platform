@@ -278,7 +278,6 @@ python-socketio==5.16.1
 pytokens==0.4.1
 pytube==15.0.0
 pytz==2025.2
-pywin32==311
 pywinpty==3.0.3
 pyxlsb==1.0.10
 PyYAML==6.0.3
